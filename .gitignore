@@ -1,0 +1,12 @@
+.venv/
+my_env/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+sample-meeting.wav
+meeting_minutes_and_tasks*.txt
+*.log
